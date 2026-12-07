@@ -1,0 +1,12 @@
+/.pio/
+/.vscode/
+/.idea/
+.env
+.env.*
+*.bin
+*.elf
+*.map
+*.o
+*.exe
+__pycache__/
+/data/
